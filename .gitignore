@@ -136,5 +136,5 @@ dmypy.json
 DS_Store
 run_script
 *.json
-config.bat
 node_modules
+.vscode
